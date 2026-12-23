@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#172554"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+</defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+<circle cx="1020" cy="70" r="130" fill="#2563EB" opacity=".23" filter="url(#blur)"/>
+<circle cx="820" cy="340" r="120" fill="#8B5CF6" opacity=".22" filter="url(#blur)"/>
+<path d="M0 285 C250 230 390 370 650 300 S1000 210 1200 260" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".28"/>
+<g opacity=".16" stroke="#93C5FD" fill="none"><path d="M900 40h190v190H900z"/><path d="M930 70h130v130H930z"/><path d="M960 100h70v70h-70z"/></g>
+<circle cx="1030" cy="170" r="74" fill="#111C32" stroke="url(#accent)" stroke-width="3"/>
+<text x="1030" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="700" fill="#F8FAFC">RA</text>
+<text x="72" y="112" font-family="Arial,sans-serif" font-size="48" font-weight="700" fill="#F8FAFC">Roa'a Alshdaifat</text>
+<rect x="72" y="135" width="82" height="5" rx="3" fill="url(#accent)"/>
+<text x="72" y="184" font-family="Arial,sans-serif" font-size="25" fill="#CBD5E1">Front-End Developer · React.js</text>
+<text x="72" y="222" font-family="Arial,sans-serif" font-size="22" fill="#94A3B8">Computer Engineer | Building thoughtful web experiences</text>
+<g font-family="Arial,sans-serif" font-size="16" font-weight="600">
+<rect x="72" y="266" width="104" height="34" rx="17" fill="#0EA5E9" opacity=".18" stroke="#38BDF8"/><text x="124" y="288" text-anchor="middle" fill="#7DD3FC">REACT</text>
+<rect x="188" y="266" width="124" height="34" rx="17" fill="#8B5CF6" opacity=".18" stroke="#A78BFA"/><text x="250" y="288" text-anchor="middle" fill="#C4B5FD">JAVASCRIPT</text>
+<rect x="324" y="266" width="100" height="34" rx="17" fill="#10B981" opacity=".16" stroke="#34D399"/><text x="374" y="288" text-anchor="middle" fill="#6EE7B7">FRONT-END</text>
+</g>
+</svg>
