@@ -5,14 +5,7 @@
 
 <div align="center">
 
-# Hi, I'm Roa'a Alshdaifat 👋
-
-### Front-End Developer (React.js) | Computer Engineer
-
-I build responsive, user-focused web experiences and enjoy turning ideas into practical software.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eng-roa-a-alshdaifat-48b672275)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Roaaalshdaifat@gmail.com)
+<img src="assets/profile-header.svg" alt="Roa'a Alshdaifat — Front-End Developer" width="100%" />
 
 </div>
 
